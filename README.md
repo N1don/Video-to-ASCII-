@@ -31,9 +31,11 @@ The project focuses on simplicity, performance, and customizable output.
 - **Playback controls** — pause, resume, and quit using your keyboard.
 
 ## Preview
-<p align="center">
+
+
 https://github.com/user-attachments/assets/3cb5a3d7-1bc7-40ac-805a-5d0604050dae
-</p>
+
+
 
 ## Requirements
 
