@@ -31,13 +31,8 @@ The project focuses on simplicity, performance, and customizable output.
 - **Playback controls** — pause, resume, and quit using your keyboard.
 
 ## Preview
-
-<img width="1275" height="714" alt="image" src="https://github.com/user-attachments/assets/3642dccf-82ab-407e-991e-bedb7cc11b6f" />
-
-
 <p align="center">
-  <!-- Replace this with your own preview -->
-  <i>Video frames transformed into animated ASCII characters.</i>
+https://github.com/user-attachments/assets/3cb5a3d7-1bc7-40ac-805a-5d0604050dae
 </p>
 
 ## Requirements
