@@ -32,7 +32,8 @@ The project focuses on simplicity, performance, and customizable output.
 
 ## Preview
 
-> Add a GIF or screenshot here once you have one.
+<img width="1275" height="714" alt="image" src="https://github.com/user-attachments/assets/3642dccf-82ab-407e-991e-bedb7cc11b6f" />
+
 
 <p align="center">
   <!-- Replace this with your own preview -->
@@ -146,10 +147,6 @@ Suggestions, bug reports, and contributions are welcome.
 4. Submit a pull request.
 
 ## License
-
-No license has been specified yet.
-
----
 
 <p align="center">
   **Made with Rust and a little bit of ASCII magic.**
